@@ -1,0 +1,13 @@
+﻿Hours_Studied,Attendance_Percent,Practice_Tests_Completed,Study_Method,Learning_Mode,Exam_Score
+1,60,0,Self_Study,Online,30
+2,65,1,Coaching,Classroom,38
+3,70,1,Online_Course,Hybrid,43
+4,72,2,Self_Study,Classroom,48
+5,75,2,Coaching,Online,55
+6,80,3,Online_Course,Hybrid,62
+7,82,3,Self_Study,Online,68
+8,85,4,Coaching,Classroom,75
+9,90,4,Online_Course,Hybrid,82
+10,95,5,Self_Study,Classroom,90
+,,,,,
+,,,,,
